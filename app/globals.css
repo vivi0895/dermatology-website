@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, sans-serif;
+  background-color: #f8fafc;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  @apply bg-slate-50 text-slate-900;
+  background-image: radial-gradient(circle at top, rgba(56, 189, 248, 0.09), transparent 28%),
+    radial-gradient(circle at 15% 19%, rgba(14, 165, 233, 0.08), transparent 18%),
+    linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background-color: rgba(14, 165, 233, 0.2);
+  color: #0f172a;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(20px);
+}
+
+.site-body {
+  min-height: 100vh;
+}
+
+.site-main {
+  padding-top: 1.5rem;
+  padding-bottom: 3rem;
+}
+
+.site-home {
+  max-width: 1140px;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 1rem;
+  border-radius: 999px;
+  text-decoration: none;
+  color: #334155;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: rgba(241, 245, 249, 0.9);
+  color: #0f172a;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.9rem 1.4rem;
+  border-radius: 999px;
+  background-color: #0ea5e9;
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 18px 40px rgba(14, 165, 233, 0.16);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0284c7;
+}
+
+.section-card {
+  border-radius: 2rem;
+  background-color: white;
+  box-shadow: 0 24px 80px rgba(15, 23, 42, 0.08);
+}
+
+.section-card-dark {
+  background-image: linear-gradient(135deg, #0f172a 0%, #111827 100%);
+}
+
+.feature-card {
+  border-radius: 1.75rem;
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  background-color: rgba(248, 250, 252, 0.9);
+  padding: 1.75rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.12);
+}
+
+.page-content {
+  max-width: 1140px;
+}
+
+.page-section {
+  padding: 2.5rem;
+}
+
+.page-section h1,
+.page-section h2,
+.hero h1 {
+  letter-spacing: -0.03em;
+}
+
+.page-section p,
+.hero p,
+.feature-card p {
+  line-height: 1.75;
+}
+
+@media (max-width: 768px) {
+  .site-nav {
+    justify-content: center;
+  }
+
+  .site-main {
+    padding-top: 1rem;
+    padding-bottom: 2rem;
+  }
+}
